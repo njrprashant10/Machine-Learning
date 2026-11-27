@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="440" viewBox="0 0 1000 440" role="img" aria-labelledby="title desc">
+  <title id="title">Heart disease feature associations</title>
+  <desc id="desc">Dataset size and correlations for selected encoded heart disease features.</desc>
+  <rect width="1000" height="440" rx="24" fill="#101827"/>
+  <text x="54" y="58" fill="#f3f6fc" font-family="Arial, sans-serif" font-size="27" font-weight="700">Heart disease | exploratory analysis</text>
+  <text x="54" y="88" fill="#9eacc2" font-family="Arial, sans-serif" font-size="15">Encoded-feature Pearson correlations with the target (not causal effects)</text>
+  <rect x="54" y="116" width="205" height="90" rx="15" fill="#1c2a3d"/>
+  <text x="76" y="151" fill="#a9b8cb" font-family="Arial, sans-serif" font-size="14">DATASET</text>
+  <text x="76" y="184" fill="#f3f6fc" font-family="Arial, sans-serif" font-size="26" font-weight="700">918 rows</text>
+  <text x="76" y="203" fill="#a9b8cb" font-family="Arial, sans-serif" font-size="13">12 features · no nulls or duplicates</text>
+  <rect x="280" y="116" width="205" height="90" rx="15" fill="#1c2a3d"/>
+  <text x="302" y="151" fill="#a9b8cb" font-family="Arial, sans-serif" font-size="14">POSITIVE CLASS</text>
+  <text x="302" y="184" fill="#f3f6fc" font-family="Arial, sans-serif" font-size="26" font-weight="700">508 / 918</text>
+  <text x="302" y="203" fill="#a9b8cb" font-family="Arial, sans-serif" font-size="13">55.3% in this dataset</text>
+  <rect x="506" y="116" width="205" height="90" rx="15" fill="#1c2a3d"/>
+  <text x="528" y="151" fill="#a9b8cb" font-family="Arial, sans-serif" font-size="14">ZERO CHOLESTEROL</text>
+  <text x="528" y="184" fill="#f3f6fc" font-family="Arial, sans-serif" font-size="26" font-weight="700">172 values</text>
+  <text x="528" y="203" fill="#a9b8cb" font-family="Arial, sans-serif" font-size="13">Imputed using non-zero mean</text>
+  <text x="54" y="254" fill="#e2e8f0" font-family="Arial, sans-serif" font-size="16" font-weight="700">Feature signal</text>
+  <text x="955" y="254" text-anchor="end" fill="#9eacc2" font-family="Arial, sans-serif" font-size="13">negative  ←  0  →  positive</text>
+  <line x1="615" y1="270" x2="615" y2="415" stroke="#45566e" stroke-width="2"/>
+  <g font-family="Arial, sans-serif" font-size="14" fill="#dbe4f0">
+    <text x="54" y="293">ST slope: Up</text><text x="54" y="327">ST slope: Flat</text><text x="54" y="361">Exercise-induced angina</text><text x="54" y="395">Maximum heart rate</text>
+  </g>
+  <g fill="#32445c">
+    <rect x="615" y="278" width="290" height="18" rx="9"/>
+    <rect x="615" y="312" width="290" height="18" rx="9"/>
+    <rect x="615" y="346" width="290" height="18" rx="9"/>
+    <rect x="615" y="380" width="290" height="18" rx="9"/>
+  </g>
+  <g fill="#60a5fa">
+    <rect x="255" y="278" width="360" height="18" rx="9"/>
+    <rect x="615" y="312" width="321" height="18" rx="9"/>
+    <rect x="615" y="346" width="287" height="18" rx="9"/>
+    <rect x="383" y="380" width="232" height="18" rx="9"/>
+  </g>
+  <g font-family="Arial, sans-serif" font-size="14" font-weight="700" fill="#f3f6fc">
+    <text x="246" y="293" text-anchor="end">-0.622</text>
+    <text x="945" y="327">+0.554</text>
+    <text x="911" y="361">+0.494</text>
+    <text x="374" y="395" text-anchor="end">-0.400</text>
+  </g>
+</svg>

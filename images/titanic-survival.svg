@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="440" viewBox="0 0 1000 440" role="img" aria-labelledby="title desc">
+  <title id="title">Titanic survival classifier comparison</title>
+  <desc id="desc">Test accuracy of five classifiers, with logistic regression and SVM tied at 80.34 percent.</desc>
+  <rect width="1000" height="440" rx="24" fill="#101827"/>
+  <text x="54" y="58" fill="#f3f6fc" font-family="Arial, sans-serif" font-size="27" font-weight="700">Titanic | classifier comparison</text>
+  <text x="54" y="88" fill="#9eacc2" font-family="Arial, sans-serif" font-size="15">Held-out accuracy on the notebook's 80/20 split</text>
+  <text x="54" y="137" fill="#cbd5e1" font-family="Arial, sans-serif" font-size="13">MODEL</text>
+  <text x="292" y="137" fill="#cbd5e1" font-family="Arial, sans-serif" font-size="13">TEST ACCURACY</text>
+  <g font-family="Arial, sans-serif" font-size="15" fill="#e2e8f0">
+    <text x="54" y="183">Logistic regression</text><text x="54" y="233">K-nearest neighbors</text><text x="54" y="283">Gaussian Naive Bayes</text><text x="54" y="333">Decision tree</text><text x="54" y="383">SVM</text>
+  </g>
+  <g fill="#293a51">
+    <rect x="292" y="164" width="520" height="25" rx="12"/><rect x="292" y="214" width="520" height="25" rx="12"/><rect x="292" y="264" width="520" height="25" rx="12"/><rect x="292" y="314" width="520" height="25" rx="12"/><rect x="292" y="364" width="520" height="25" rx="12"/>
+  </g>
+  <g fill="#a78bfa">
+    <rect x="292" y="164" width="418" height="25" rx="12"/><rect x="292" y="214" width="406" height="25" rx="12"/><rect x="292" y="264" width="403" height="25" rx="12"/><rect x="292" y="314" width="400" height="25" rx="12"/><rect x="292" y="364" width="418" height="25" rx="12"/>
+  </g>
+  <g font-family="Arial, sans-serif" font-size="15" font-weight="700" fill="#f3f6fc">
+    <text x="834" y="183">80.34%</text><text x="834" y="233">78.09%</text><text x="834" y="283">77.53%</text><text x="834" y="333">76.97%</text><text x="834" y="383">80.34%</text>
+  </g>
+  <rect x="54" y="405" width="892" height="1" fill="#34445a"/>
+  <text x="54" y="428" fill="#8493a8" font-family="Arial, sans-serif" font-size="12">889 rows after dropping two missing embarkation records · age imputed with the mean · random_state=42</text>
+</svg>
