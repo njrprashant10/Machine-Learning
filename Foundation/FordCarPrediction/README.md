@@ -6,9 +6,9 @@ This project uses vehicle listing attributes to estimate used Ford car prices. T
 
 - [Notebook](./ford.ipynb.ipynb)
 - [Dataset](./ford.csv)
-- [Project illustration](../../images/ford-price.svg)
+- [Project illustration](../../images/ford-price.png)
 
-![Ford used-car price regression comparison](../../images/ford-price.svg)
+![Ford used-car price regression comparison](../../images/ford-price.png)
 
 ## Dataset and workflow
 

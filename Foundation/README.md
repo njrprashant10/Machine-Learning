@@ -14,7 +14,7 @@ This folder contains foundational supervised-learning projects in vehicle-price 
 
 The Ford project compares two ways to encode categorical vehicle features for a linear-regression price model.
 
-![Ford used-car price regression comparison](../images/ford-price.svg)
+![Ford used-car price regression comparison](../images/ford-price.png)
 
 The one-hot encoded model achieved **0.8397 R²** on its 33% test split, versus **0.7310 R²** for the label-encoded version. The dataset includes a model year of 2060, so unusual records should be reviewed before training.
 
@@ -24,9 +24,11 @@ See the dedicated [Ford project README](./FordCarPrediction/README.md) for detai
 
 The notebook explores medical charges, performs feature engineering and encoding, analyzes feature relationships, and evaluates a linear-regression baseline.
 
-![Insurance cost analysis chart](../images/insurance-costs.svg)
+![Insurance cost analysis chart](../images/insurance-costs.png)
 
 **Key finding:** Smoker status had the largest inspected Pearson correlation with charges (**+0.787**). The linear-regression baseline reached **0.7688 R²** on an 80/20 holdout split. Correlation should not be interpreted as causation.
+
+See the [insurance notebook](./insurance.ipynb) and [dataset](./insurance.csv).
 
 ## General notes
 

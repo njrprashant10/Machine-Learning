@@ -5,9 +5,9 @@ This notebook explores the Titanic passenger dataset and compares multiple class
 ## Project files
 
 - [Notebook](./titanicmodels.ipynb)
-- [Model comparison figure](../../images/titanic-survival.svg)
+- [Model comparison figure](../../images/titanic-survival.png)
 
-![Titanic classifier comparison](../../images/titanic-survival.svg)
+![Titanic classifier comparison](../../images/titanic-survival.png)
 
 ## Workflow
 
